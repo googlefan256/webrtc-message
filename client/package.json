@@ -1,0 +1,30 @@
+{
+  "name": "webrtc-message",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:minify": "html-minifier ./dist/index.html --collapse-whitespace --remove-comments --minify-js true -o ./dist/index.html",
+    "build:tsc": "tsc",
+    "build:vite": "vite build --outDir ./dist",
+    "build": "run-s build:tsc build:vite build:minify",
+    "preview": "vite preview",
+    "format": "oxfmt"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "@types/node": "^25.9.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "html-minifier": "^4.0.0",
+    "npm-run-all": "^4.1.5",
+    "oxfmt": "^0.55.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12",
+    "vite-plugin-singlefile": "^2.3.3"
+  }
+}
